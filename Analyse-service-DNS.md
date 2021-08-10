@@ -11,27 +11,27 @@
 
 <details>
 <summary><b>Solution A : Bind9</b></summary>
-A venir...
+BIND9 est le serveur DNS le plus utilisé sur Internet (79 % des serveurs en 2008:2009), spécialement sur les systèmes de type UNIX et est devenu de faite un standard.
 </details>
 
 <details>
 <summary><b>Solution B : Unbound</b></summary>
-A venir...
+Unbound est un résolveur DNS validateur, cache, récursif développé par NLnet Labs, VeriSign Inc., Nominet, et Kirei. Le logiciel est distribué sous licence BSD.
 </details>
 
 <details>
 <summary><b>Solution C : PowerDNS</b></summary>
-A venir...
+PowerDNS est un serveur libre de nom de domaine sous licence GNU GPL. Il permet de gérer des noms de domaines dans une base de données PostgreSQL ou MySQL.
 </details>
 
 <details>
 <summary><b>Solution D : DNSmasq</b></summary>
-A venir...
+Dnsmasq est un serveur léger conçu pour fournir les services DNS, DHCP, Bootstrap Protocol et TFTP pour un petit réseau, voire pour un poste de travail. Il permet d'offrir un service de nommage des machines du réseau interne non intégrées au service de nommage global (i.e. le service DNS d'Internet). Le service de nommage est associé au service d'adressage de telle manière que les machines dont le bail DHCP est fourni par Dnsmasq peuvent avoir automatiquement un nom DNS sur le réseau interne. Le logiciel offre un service DHCP statique ou dynamique.
 </details>
 
 <details>
 <summary><b>Solution E : MaraDNS</b></summary>
-A venir...
+MaraDNS est un système de distribution de noms de domaine (DNS) open-source (sous licence BSD), qui agit comme un serveur de noms en cache, récursif ou authoritatif.
 </details>
 
 
