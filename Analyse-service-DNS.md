@@ -11,24 +11,29 @@
 
 <details>
 <summary><b>Solution A : Bind9</b></summary>
-> A venir...
-</details>
-- Unbound
-<details>
 A venir...
 </details>
-- PowerDNS
+
 <details>
+<summary><b>Solution B : Unbound</b></summary>
 A venir...
 </details>
-- DNSmasq
+
 <details>
+<summary><b>Solution C : PowerDNS</b></summary>
 A venir...
 </details>
-- MaraDNS
+
 <details>
+<summary><b>Solution D : DNSmasq</b></summary>
 A venir...
 </details>
+
+<details>
+<summary><b>Solution E : MaraDNS</b></summary>
+A venir...
+</details>
+
 
 ## Comparatif (non finalisé)
 
