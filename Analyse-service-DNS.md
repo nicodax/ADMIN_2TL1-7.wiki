@@ -8,7 +8,7 @@
 # Identification et comparaison des solutions possibles
 
 ## Solutions possibles:
-- A. Bind9
+- Bind9
 <details>
 A venir...
 </details>
