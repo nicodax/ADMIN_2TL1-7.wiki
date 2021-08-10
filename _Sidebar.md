@@ -1,8 +1,9 @@
 * [[Schéma WoodyToys]]
 
 # Plans de travail
-* [[Analyse service A]]
-* [[Etat des configurations du service A]]
+* [[Plan de travail de Grégoire]]
+* [[Plan de travail de Liam]]
+* [[Plan de travail de Nicolas]]
 
 # Service A
 * [[Analyse service A]]
