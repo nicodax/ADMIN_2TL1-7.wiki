@@ -35,7 +35,7 @@ MaraDNS est un système de distribution de noms de domaine (DNS) open-source (so
 </details>
 
 
-## Comparatif (non finalisé)
+## Comparatif
 
 | Bind9 | Unbound | PowerDNS| DNSmasq | MaraDNS	|
 |---   |---	|---	|---	|---	|
@@ -51,7 +51,7 @@ MaraDNS est un système de distribution de noms de domaine (DNS) open-source (so
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Bind9, c'est cool.
 
 
 ## Eléments de configuration
