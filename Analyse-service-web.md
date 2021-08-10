@@ -31,7 +31,7 @@ Par ex :
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
+| Apache |NGINX  	|LightTPD	| 
 |---   |---	|---	|---	|---	|
 | A     |   	|   	|   	|   	|
 | B  	|   	|   	|   	|   	|
