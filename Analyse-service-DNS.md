@@ -1,20 +1,21 @@
 # Besoins techniques
 
-Le client demande que les sites web de la société soient disponibles pour les clients et leurs partenaires.
-Le client demande que les employés aient accès à leurs adresse email de n'importe quel endroit.
-Le client demande un controle du traffic web généré par les employés.
+- A. Le client demande que les sites web de la société soient disponibles pour les clients et leurs partenaires.
+- B. Le client demande que les employés aient accès à leurs adresse email de n'importe quel endroit.
+- C. Le client demande un controle du traffic web généré par les employés.
  
 
 # Identification et comparaison des solutions possibles
 
-Liam je te deteste
-
-## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
-
+## Solutions possibles:
+- A. Bind9
+<details>
+A venir...
+</details>
+- B. Unbound
+- C. PowerDNS
+- D. DNSmasq
+- E. MaraDNS
 
 ## Comparatif (non finalisé)
 
