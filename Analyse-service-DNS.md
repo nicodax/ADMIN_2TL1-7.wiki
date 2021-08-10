@@ -1,13 +1,13 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
-
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+Le client demande que les sites web de la société soient disponibles pour les clients et leurs partenaires.
+Le client demande que les employés aient accès à leurs adresse email de n'importe quel endroit.
+Le client demande un controle du traffic web généré par les employés.
+ 
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
+Liam je te deteste
 
 ## Descriptif des solutions possibles
 - A. Solution Google Cloud : 2To pour 100 euros / an
