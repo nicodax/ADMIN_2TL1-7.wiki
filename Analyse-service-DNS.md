@@ -12,19 +12,19 @@
 <details>
 A venir...
 </details>
-- B. Unbound
+- Unbound
 <details>
 A venir...
 </details>
-- C. PowerDNS
+- PowerDNS
 <details>
 A venir...
 </details>
-- D. DNSmasq
+- DNSmasq
 <details>
 A venir...
 </details>
-- E. MaraDNS
+- MaraDNS
 <details>
 A venir...
 </details>
