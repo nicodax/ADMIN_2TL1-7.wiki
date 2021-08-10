@@ -37,7 +37,7 @@ A venir...
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
+| Bind9 | Unbound | PowerDNS| DNSmasq | MaraDNS	|
 |---   |---	|---	|---	|---	|
 | A     |   	|   	|   	|   	|
 | B  	|   	|   	|   	|   	|
