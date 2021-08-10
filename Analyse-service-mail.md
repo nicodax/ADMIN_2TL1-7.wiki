@@ -46,11 +46,11 @@ depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur 
 
 | MTA | Postfix | Sendmail | Exim |
 | --- | --- | --- | --- |
-| OS | | | |
-| SMTP | | | |
-| POP3 | | | |
-| POP3 | | | |
-| POP3 | | | |
+| OS | cross-platform | cross-platform | UNIX |
+| Support | excellente documentation | léger et peu user-friendly | grosse communauté d'utilisateur (forums, etc.) |
+| Liscence | IBM Public Liscence 1.0 | Sendmail Liscence | GNU GPL | 
+| Pros | Orienté sécurité, Vitesse de mise en file d'attente élevée, facile à configurer  | Portabilité, flexibilité, facile à configurer | Evolutivité, configuration flexible et facile |
+| Cons | Difficile à personaliser | difficile à personaliser, faible mécanisme de sécurité | complexe, architecture "monolithique", vitesse de fonctionnement de la file d'attente peu rapide |
 
 ## Choix, descriptif précis et justification de la solution
 
