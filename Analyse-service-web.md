@@ -20,6 +20,8 @@ pour le site vitrine, et de sites dynamiques en PHP/MySQL pour l’ERP et le sit
 
 # Solutions possibles
 
+Dans la liste des serveurs web existants on trouve plein d'offre différentes mais ceux qui reviennent souvent sont Apache, NGINX et LighthtTPD
+
 ## Comparatif
 
  Apache  | NGINX  | LightTPD |
