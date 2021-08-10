@@ -20,21 +20,37 @@ depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur 
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+<details>
+<summary><b>Solution A : Postfix</b></summary>
+
+> Postfix provides tons of parameters and options and features a security-oriented architecture. Although many milters (mail filters) can be used with Postfix out-of-the-box, you’ll have to learn how to tweak logic using them. 
+
+</details>
+
+<details>
+<summary><b>Solution B : Sendmail</b></summary>
+
+> Sendmail is not dead, but it’s dying. Since 1996, its market share dropped from 80% to 4% of all online public email servers on the Internet.
+
+</details>
+
+<details>
+<summary><b>Solution C : Exim</b></summary>
+
+> Exim is like a framework with its own application language to perform complex configurations. It has an advanced multi-step mail processing logic which is suitable for complex cases.
+
+</details>
 
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
-
+| MTA | Postfix | Sendmail | Exim |
+| --- | --- | --- | --- |
+| OS | | | |
+| SMTP | | | |
+| POP3 | | | |
+| POP3 | | | |
+| POP3 | | | |
 
 ## Choix, descriptif précis et justification de la solution
 
