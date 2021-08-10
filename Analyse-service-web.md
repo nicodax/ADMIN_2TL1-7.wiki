@@ -41,9 +41,13 @@ Et les inconvénients d'un sevrer Apache ne sont pas conséquents dans le cadre 
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
-
+- [ ] Pouvoir travailler sur Linux (Ubuntu)
+- [ ] Installer Apache sur le vps du serveur Web
+- [ ] Configurer Apache 
+- [ ] Mise en place du service php
+- [ ] Installer le serveur MySQL
+- [ ] Configurer le serveur MySQL
+- [ ] Sécuriser le serveur 
+   - [ ] Changer le mot de passe
+   - [ ] Enlever l'accès anonyme
+   - [ ] Enlever l'accès root depuis d'autre utilisateur 
