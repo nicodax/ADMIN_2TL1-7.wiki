@@ -18,18 +18,9 @@ pour le site vitrine, et de sites dynamiques en PHP/MySQL pour l’ERP et le sit
 - Mettre en place le site b2b.woodytoys.be
 
 
-# Identification et comparaison des solutions possibles
+# Solutions possibles
 
-Par ex : 
-
-## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
-
-
-## Comparatif (non finalisé)
+## Comparatif
 
  Apache  | NGINX  | LightTPD |
 | :------------: |:---------------:| :-----: |
