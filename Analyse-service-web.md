@@ -34,7 +34,7 @@ Dans la liste des serveurs web existants on trouve plein d'offre différentes ma
 
 # Choix et justifications de la solution choisie
 
-Suite à l'analyse, nous préconisons l'utilisation du serveur web Apache. Premièrement Apache est open source, même dans le domaine commerciale ce qui réduira le coût du développement. Ensuite il s'agit du serveur web le plus populaire, donc en plus des avantages cité ci-dessus la grande communauté du serveur web permet de ne pas avoir de difficulté pour de trouver de la documentation et de l'aide.
+Suite au comparatif, nous préconisons l'utilisation du serveur web Apache. Premièrement Apache est open source, même dans le domaine commerciale ce qui réduira le coût du développement. Ensuite il s'agit du serveur web le plus populaire, donc en plus des avantages cité ci-dessus la grande communauté du serveur web permet de ne pas avoir de difficulté pour de trouver de la documentation et de l'aide.
 Et les inconvénients d'un sevrer Apache ne sont pas conséquents dans le cadre du projet, dans notre cas, le trafic ne sera pas important on aura donc pas à générer un tel problème.
 
 ## Eléments de configuration
