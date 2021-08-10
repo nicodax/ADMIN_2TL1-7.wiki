@@ -1,5 +1,9 @@
 * [[Schéma WoodyToys]]
 
+# Plans de travail
+* [[Analyse service A]]
+* [[Etat des configurations du service A]]
+
 # Service A
 * [[Analyse service A]]
 * [[Etat des configurations du service A]]
