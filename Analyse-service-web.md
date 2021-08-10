@@ -34,9 +34,9 @@ Par ex :
  Apache  | NGINX  | LightTPD |
 | :------------ |:---------------:| -----:|
 | Très populaire    | Très léger | Rapide |
-| Multiplateforme    | Grandes performances        |   Flexible |
-| Open source | configuration simple        |    Un seul fichier de configuration |
-|             | bien documenté
+| Multiplateforme    | Grandes performances  | Flexible |
+| Open source | configuration simple | Un seul fichier de configuration |
+| - Trop d’options de configuration  | bien documenté | 
 
 ## Choix, descriptif précis et justification de la solution
 
