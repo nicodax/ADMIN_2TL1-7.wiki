@@ -43,8 +43,10 @@ A venir...
 |✔️ Documentation extensive |✔️ Très sécurisé |✔️ Très sécurisé |✔️ Fait pour les petits réseaux |   	|
 |✔️ Réputés : 70% des serveurs l'utilisent|✔️ Très rapide |✔️ Facile à configurer |✔️ Facile à configurer |   	|
 |✔️ Compatible avec: Linux, NetBSD, FreeBSD, OpenBSD, macOs et Windows|✔️ Compatible avec: FreeBSD, OpenBSD, NetBSD, Linux et Windows|   	|   	|   	|
-|✔️ Contient toutes les fonctionnalités DNS basic |   	|   	|   	|   	|
-|✔️   	|   	|   	|   	|   	|
+|✔️ Contient toutes les fonctionnalités DNS basic |❌ Peu de documentation |   	|   	|   	|
+|❌ Nécéssite un redémarrage après un changement de configuration |   	|   	|   	|   	|
+|❌ Lent car lourd en code |   	|   	|   	|   	|
+|❌ Compliqué à configurer |   	|   	|   	|   	|
 
 
 
