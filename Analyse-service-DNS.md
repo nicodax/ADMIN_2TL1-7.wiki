@@ -8,9 +8,10 @@
 # Identification et comparaison des solutions possibles
 
 ## Solutions possibles:
-- Bind9
+
 <details>
-A venir...
+<summary><b>Solution A : Bind9</b></summary>
+> A venir...
 </details>
 - Unbound
 <details>
