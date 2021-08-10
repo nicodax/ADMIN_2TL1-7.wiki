@@ -40,7 +40,7 @@ A venir...
 
 | Bind9 | Unbound | PowerDNS| DNSmasq | MaraDNS	|
 |---   |---	|---	|---	|---	|
-|✔️ Documentation extensive |✔️ Très sécurisé |✔️ Très sécurisé |   	|   	|
+|✔️ Documentation extensive |✔️ Très sécurisé |✔️ Très sécurisé |✔️ Fait pour les petits réseaux |   	|
 |✔️ Réputés : 70% des serveurs l'utilisent|✔️ Très rapide |✔️ Facile à configurer |✔️ Facile à configurer |   	|
 |✔️ Compatible avec tous les OS: Linux, windows,...|✔️ Compatible avec tous les OS: Linux, windows,... |   	|   	|   	|
 |✔️ Contient toutes les fonctionnalités DNS basic |   	|   	|   	|   	|
