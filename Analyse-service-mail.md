@@ -63,7 +63,9 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 - [ ] Installer Postfix et le configurer comme serveur SMTP.
 - [ ] Installer Dovecot et le configurer comme serveur POP/IMAP.
+- [ ] Définir le nom de domaine du service mail (l1-7.ephec-ti.be).
 - [ ] Créer une adresse mail pour chaque employé (nom.prenom@l1-7.ephec-ti.be).
+- [ ] Stocker les informations des utilisateurs dans la BDD.
 - [ ] Créer l'adresse mail contact@l1-7.ephec-ti.be.
     - [ ] Rediriger les mails entrant vers le mail employé de la secrétaire.
 - [ ] Créer l'adresse mail b2b@l1-7.ephec-ti.be.
