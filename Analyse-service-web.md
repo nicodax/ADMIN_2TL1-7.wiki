@@ -1,9 +1,13 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
+L'entreprise WoodyToys souhaite 3 sites web différents.
 
+- Site présentant les produits de l'entreprise : www.woodytoys.be
+- Site de vente réservé uniquement de vendeur à vendeur : b2b.woodytoys.be
+- Un outil ERP Web uniquement accessible sur le réseau interne pour la gestion des clients, commandes, stocks et l'organisation de la production
 
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+le code source de ces trois sites est préexistant, il s’agit d’un site statique en HTML/CSS
+pour le site vitrine, et de sites dynamiques en PHP/MySQL pour l’ERP et le site de vente en ligne.”
 
 # Identification et comparaison des solutions possibles
 
