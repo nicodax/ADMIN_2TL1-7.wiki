@@ -32,10 +32,10 @@ Dans la liste des serveurs web existants on trouve plein d'offre différentes ma
 | ❌ Trop d’options de configuration (Complexe)  | ✔️ bien documenté | 
 | ❌ Supporte pas la surcharge de trafic | |
 
-## Choix, descriptif précis et justification de la solution
+# Choix et justifications de la solution choisie
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
-
+Suite à l'analyse, nous préconisons l'utilisation du serveur web Apache. Premièrement Apache est open source, même dans le domaine commerciale ce qui réduira le coût du développement. Ensuite il s'agit du serveur web le plus populaire, donc en plus des avantages cité ci-dessus la grande communauté du serveur web permet de ne pas avoir de difficulté pour de trouver de la documentation et de l'aide.
+Et les inconvénients d'un sevrer Apache ne sont pas conséquents dans le cadre du projet, dans notre cas, le trafic ne sera pas important on aura donc pas à générer un tel problème.
 
 ## Eléments de configuration
 
