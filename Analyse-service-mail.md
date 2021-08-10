@@ -1,13 +1,23 @@
+# Cahier des charges
+
+L’entreprise fournit une adresse mail à chacun de ses employés, au format nom.prenom@woodytoys.be. 
+
+Elle dispose également d’adresse mail génériques, dont actuellement :
+* contact@woodytoys.be, redirigée chez la secrétaire.
+* b2b@woodytoys.be, redirigée sur les commerciaux.
+
+Les employés doivent pouvoir consulter leur courrier électronique et en envoyer à l’aide d’un client mail classique (i.e. pas webmail en interne)
+depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur mail en déplacement ou à domicile.
+
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
-
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+* Implémenter un serveur POP et IMAP (courrier entrant).
+* Implémenter un serveur SMTP (courrier sortant).
+* Configurer le SOA externe pour l'envoi/réception de mails.
+* Attribuer une adresse mail à chaque employé (nom.prenom@woodtoys.be).
+* Configurer les adresses mail génériques (contact@woodtoys.be & b2b@woodtoys.be).
 
 # Identification et comparaison des solutions possibles
-
-Par ex : 
 
 ## Descriptif des solutions possibles
 - A. Solution Google Cloud : 2To pour 100 euros / an
