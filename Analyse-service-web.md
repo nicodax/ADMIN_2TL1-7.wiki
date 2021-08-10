@@ -32,7 +32,7 @@ Par ex :
 ## Comparatif (non finalisé)
 
  Apache  | NGINX  | LightTPD |
-| :------------ |:---------------:| :----- |
+| :------------: |:---------------:| :-----: |
 | Très populaire    | Très léger | Rapide |
 | Multiplateforme    | Grandes performances  | Flexible |
 | Open source | configuration simple | Un seul fichier de configuration |
