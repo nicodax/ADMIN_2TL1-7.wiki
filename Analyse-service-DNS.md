@@ -1,6 +1,6 @@
 # Besoins techniques
 
-- A. Le client demande que les sites web de la société soient disponibles pour les clients et leurs partenaires.
+- A. Le client demande que les sites web de la société soient disponibles en ligne pour les clients et leurs partenaires.
 - B. Le client demande que les employés aient accès à leurs adresse email de n'importe quel endroit.
 - C. Le client demande un controle du traffic web généré par les employés.
  
