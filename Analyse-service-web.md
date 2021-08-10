@@ -51,3 +51,4 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
    - [ ] Changer le mot de passe
    - [ ] Enlever l'accès anonyme
    - [ ] Enlever l'accès root depuis d'autre utilisateur 
+- [ ] Installer et configurer PhpMyAdmin 
