@@ -1,7 +1,7 @@
 * [[Schéma WoodyToys]]
 
 # Plans de travail
-* [[Organisation]]
+* [Organisation (Trello)](https://trello.com/b/QLA19ect/kanban-template)
 * [[Plan de travail commun]]
 * [[Plan de travail de Grégoire]]
 * [[Plan de travail de Liam]]
