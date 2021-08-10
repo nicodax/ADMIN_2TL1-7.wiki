@@ -5,17 +5,23 @@
 * [[Plan de travail de Liam]]
 * [[Plan de travail de Nicolas]]
 
-# Service A
-* [[Analyse service A]]
-* [[Etat des configurations du service A]]
-* [[Documentation du service A]]
-* [[Sécurisation du service A]]
+# Service Web
+* [[Analyse service web]]
+* [[Etat des configurations du service web]]
+* [[Documentation du service web]]
+* [[Sécurisation du service web]]
 
-# Service B 
-* Analyse service B
-* Etat des configurations du service B
-* Documentation du service B
-* Sécurisation du service B
+# Service Mail
+* [[Analyse service mail]]
+* [[Etat des configurations du service mail]]
+* [[Documentation du service mail]]
+* [[Sécurisation du service mail]]
+
+# Service DNS
+* [[Analyse service DNS]]
+* [[Etat des configurations du service DNS]]
+* [[Documentation du service DNS]]
+* [[Sécurisation du service DNS]]
 
 # Prototype
 
