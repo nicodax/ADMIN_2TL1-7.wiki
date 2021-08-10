@@ -19,7 +19,7 @@ depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur 
 
 # Identification et comparaison des solutions possibles
 
-## Descriptif des solutions possibles
+## Descriptif des solutions possibles (SMTP)
 <details>
 <summary><b>Solution A : Postfix</b></summary>
 
@@ -41,8 +41,7 @@ depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur 
 
 </details>
 
-
-## Comparatif (non finalisé)
+## Comparatif (SMTP)
 
 | MTA | Postfix | Sendmail | Exim |
 | --- | --- | --- | --- |
@@ -54,16 +53,15 @@ depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Suite à l'analyse, nous préconisons la solution de Postfix parce que la documentation est extensive, ce qui facillite la prise de main et le déboggage du service. De plus, il s'agit d'un MTA orienté sécurité, ce qui ne manque pas d'intérêt dans le cadre de l'entreprise WoodyToys.
 
+L'utilisation de Postfix implique l'utilisation d'un autre serveur pour le courrier entrant : nous implémenterons Dovecot. Il s'agit d'un serveur POP/IMAP open-source pour les systèmes UNIX. Dovecot est rapide et simple à configurer, ne nécessite aucune administration particulière et possède une documentation satisfaisante. 
 
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
-
+- [ ] Installer Postfix et le configurer comme serveur SMTP.
+- [ ] Installer Dovecot et le configurer comme serveur POP/IMAP.
+- [ ] Créer une adresse mail pour chaque employé (nom.prenom@l1-7.ephec-ti.be).
+- [ ] Créer l'adresse mail contact@l1-7.ephec-ti.be
