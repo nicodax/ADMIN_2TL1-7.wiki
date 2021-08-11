@@ -79,14 +79,7 @@ docker-compose up [-d]
 
 > -d permet d'exécuter la commande en mode détaché (background)
 
-## Docker Services
-
-Lister les services : 
+Stopper l'exécution des containers : 
 ```bash
-docker service ls
-```
-
-Supprimmer un service : 
-```bash
-docker service rm SERVICE_NAME
+docker-compose down
 ```
