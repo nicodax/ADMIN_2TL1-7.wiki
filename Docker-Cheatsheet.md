@@ -1,29 +1,28 @@
 # DOCKER CHEATSHEET
 
-## Créer une image docker
+## Docker Images
+
+Construire une image à partir d'un Dockerfile
 ```bash
-docker build -t daxxramass/web .
+docker build [-t IMAGE_NAME[:TAG_NAME]] PATH
 ```
 
-## Lister toutes les images docker
+Lister les images
 ```bash
 docker images
 ```
 
-## Exécuter une image docker
+Exécuter une image : 
 ```bash
-docker run -p 8080:80 --name web-service daxxramass/web
+docker run [-d] [-p CONTAINER_PORT:HOST_PORT] [--name CONTAINER_NAME] IMAGE_NAME
 ```
+
+> -d permet d'exécuter la commande en mode détaché (background)
+>
 > -p permet de spécifier quel port de la machine client doit être
 > mappé au port que l'application écoute.
 >
 > --name permet d'assigner un nom au container.
-
-## Exécuter une image docker en mode détaché
-```bash
-docker run -d -p 8080:80 --name web-service daxxramass/web
-```
-> -d permet de lancer le mode détaché
 
 ## DockerHub
 
@@ -32,61 +31,62 @@ Connection à DockerHub :
 docker login
 ```
 
-Tagger une image avec un numéro de version :
+Tagger une image :
 ```bash
-docker tag daxxramass/web daxxramass/web:[VERSION_NUMBER]
+docker tag SOURCE_IMAGE[:TAG] TARGET_IMAGE[:TAG]
 ```
 
 Push une image sur DockerHub :
 ```bash
-docker push daxxramass/web:[VERSION_NUMBER]
+docker push IMAGE_NAME[:TAG]
 ```
 
 Pull une image sur DockerHub :
 ```bash
-docker pull daxxramass/web:[VERSION_NUMBER]
+docker pull IMAGE_NAME[:TAG]
 ```
 
 ## Docker containers
 
-Lister tous les containers Dockers :
+Lister les containers :
 ```bash
-docker ps -a
+docker ps [-a]
 ```
 
-Lister tous les containers Dockers en exécution :
+> -a permet d'afficher l'entièreté des containers (par défaut, affiche uniquement ceux en cours d'exécution)
+
+Inspecter les logs d'un container :
 ```bash
-docker ps
+docker logs CONTAINER_NAME
 ```
 
-Inspecter les logs d'un container docker :
+Interrompre l'exécution d'un container :
 ```bash
-docker logs web-service
+docker stop CONTAINER_NAME
 ```
 
-Interrompre l'exécution d'un container docker :
+Démarrer l'exécution d'un container :
 ```bash
-docker stop web-service
-```
-
-Démarrer l'exécution d'un container docker :
-```bash
-docker start web-service
+docker start CONTAINER_NAME
 ```
 
 ## Docker Compose
 
-Initialiser Docker Compose :
+Construit, (re)crée, démarre et attache les containers à un service :
 ```bash
-docker-compose up
+docker-compose up [-d]
 ```
 
-Initialiser Docker Compose en mode détaché :
+> -d permet d'exécuter la commande en mode détaché (background)
+
+## Docker Services
+
+Lister les services : 
 ```bash
-docker-compose up -d
+docker service ls
 ```
 
-Redémarrer Docker Compose (containers existants) :
+Supprimmer un service : 
 ```bash
-docker-compose restart
+docker service rm SERVICE_NAME
 ```
