@@ -41,14 +41,14 @@ Et les inconvénients d'un sevrer Apache ne sont pas conséquents dans le cadre 
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [ ] Pouvoir travailler sur Linux (Ubuntu)
+- [x] Pouvoir travailler sur Linux (Ubuntu)
 - [ ] Installer Apache sur le vps du serveur Web
-- [ ] Configurer Apache 
-- [ ] Mise en place du service php
-- [ ] Installer le serveur MySQL
-- [ ] Configurer le serveur MySQL
+- [x] Configurer Apache 
+- [x] Mise en place du service php
+- [x] Installer le serveur MySQL
+- [x] Configurer le serveur MySQL
 - [ ] Sécuriser le serveur 
    - [ ] Changer le mot de passe
    - [ ] Enlever l'accès anonyme
    - [ ] Enlever l'accès root depuis d'autre utilisateur 
-- [ ] Installer et configurer PhpMyAdmin 
+- [x] Installer et configurer PhpMyAdmin 
