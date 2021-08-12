@@ -60,6 +60,11 @@ Inspecter les logs d'un container :
 docker logs CONTAINER_NAME
 ```
 
+Supprimer un container :
+```bash
+docker container rm CONTAINER_NAME
+```
+
 Interrompre l'exécution d'un container :
 ```bash
 docker stop CONTAINER_NAME
