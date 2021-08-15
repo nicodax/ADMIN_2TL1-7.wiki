@@ -1,3 +1,5 @@
+Responsable : [Nicolas Daxhelet](https://github.com/nicodax)
+
 # Cahier des charges
 
 L’entreprise fournit une adresse mail à chacun de ses employés, au format nom.prenom@woodytoys.be. 
