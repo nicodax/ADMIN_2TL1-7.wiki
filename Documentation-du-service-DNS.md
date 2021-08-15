@@ -308,7 +308,7 @@ Le container ns devrait apparaitre.
 
 Après toute modification d'un fichier de configuration, il est nécessaire de reconstruire l'image docker du service et relancer l'exécution du container en question.
 
-Dans le cas du service DNS :
+Dans le cas du service DNS (depuis le PWD /DNS):
 
 ```bash
 > docker container stop ns
@@ -326,6 +326,8 @@ Il est plus facile (mais pas plus rapide) de relancer la construction via docker
 ```
 
 ## Procédure pour mettre à jour le logiciel serveur
+
+Depuis l'invite de commande du serveur DNS :
 
 ```bash
 > apt-get update && apt-get upgrade
