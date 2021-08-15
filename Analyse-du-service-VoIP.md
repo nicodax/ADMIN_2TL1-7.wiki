@@ -100,7 +100,7 @@ SIPfoundry est un PBX open-source a priori gratuit, mais l'équipe de développe
 | Pros | Gratuit, très bonne réputation (leader du marché), beaucoup de fonctionalités | Gratuit la première année (ensuite ça reste pas très cher: autour d'1€ par mois et par utilisateur), bonne documentation et très grosse communauté | Les mêmes fonctionalités qu'Asterisk |
 | Cons | Assez ancien, faible évolutivité, difficile à maintenir sur une entreprise grandissante | Aide limitée | Les paquets de support professionnel sont payants |
 
-## Choix, descriptif précis et justification de la solution
+# Choix, descriptif précis et justification de la solution
 
 Nous avons décidé de choisir Asterisk pour implémenter le service VoIP de WoodToys. En effet, il s'agit là du leader sur le marché des PBX. De surcroit, cette solution est gratuite, ce qui représente un avantage non négligeable pour l'entreprise WoodToys.
 
@@ -127,6 +127,12 @@ Le seul bémol que nous opposerons à Asterisk est sa portabilité. En effet, Wo
 | Boîte vocale | 5000 | Joignable uniquement en interne |
 
 La boîte vocale enregistre les messages vocaux destinés à un numéro SIP spécifique. Ce numéro peut alors les consulter en appelant le numéro SIP de la boîte vocale (5000)
+
+# Schéma du réseau
+
+[[Schéma Réseau]]
+
+Le serveur VoIP est située dans le réseau DMZ (172.16.20.0/24) et identifiée par l'adresse IPv4 172.16.20.4.
 
 # Eléments de configuration
 

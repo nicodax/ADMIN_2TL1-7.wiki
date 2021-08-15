@@ -76,7 +76,13 @@ De plus, Postfix inclus le MUA (Mail User Agent) PostfixAdmin.
 
 L'utilisation de Postfix implique l'utilisation d'un autre service pour le courrier entrant : nous implémenterons Dovecot. Il s'agit d'un serveur POP/IMAP open-source très réputé pour son service IMAP. Dovecot est rapide et simple à configurer, ne nécessite aucune administration particulière et possède une documentation satisfaisante. 
 
-## Eléments de configuration
+# Schéma du réseau
+
+[[Schéma Réseau]]
+
+Le serveur MAIL est située dans le réseau DMZ (172.16.20.0/24) et identifiée par l'adresse IPv4 172.16.20.2.
+
+# Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
