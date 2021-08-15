@@ -419,6 +419,8 @@ Toutefois, cette même commande sans préciser le @VPS_IP n'aboutissait à rien.
 > dig b2b.daxhelet.ovh
 ```
 
-Nous n'avions pas changé la configuration DNS du VPS. Celle ci était toujours pointée vers les serveurs DNS d'OVH.
+Un peu de contexte: nous n'avons pas été assez proactif en cours d'année pour profiter du nom de domaine de l'EPHEC, aussi nous avons utilisé mon nom de domaine (daxhelet.ovh).
+
+Nous n'avions pas changé le serveur DNS du nom de domaine. Celui-ci était toujours pointée vers les serveurs DNS d'OVH.
 
 Après avoir changé cela (et attendu quelques heures que la modification s'effectue), tout fonctionnait comme attendu.
