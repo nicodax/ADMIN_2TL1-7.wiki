@@ -142,3 +142,6 @@ Le container est lié à la base de données afin de pouvoir en modifier le cont
 Se référer au fichier [docker-compose.yml](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/docker-compose.yml).
 
 # Sites internet publiques :
+
+* Le site vitrine de WoodyToys est accessibles à l'URL suivant : [http://www.daxhelet.ovh/](http://www.daxhelet.ovh/).
+* Le site b2b de WoodyToys est accessible à l'URL suivant : [http://b2b.daxhelet.ovh/](http://b2b.daxhelet.ovh/).
