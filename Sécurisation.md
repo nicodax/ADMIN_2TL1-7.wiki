@@ -1,3 +1,5 @@
+Responsable : [Nicolas Daxhelet](https://github.com/nicodax)
+
 # Analyse de sécurité
 
 * Identification des risques
