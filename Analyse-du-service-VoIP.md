@@ -1,3 +1,5 @@
+Responsable : [Nicolas Daxhelet](https://github.com/nicodax)
+
 # Cahier des charges
 
 Il est nécessaire de concevoir un nouveau plan d'adressage en téléphonie IP.
