@@ -2,8 +2,8 @@
 
 L'entreprise WoodyToys souhaite 3 sites web différents.
 
-- Un site présentant les produits de l'entreprise : www.woodytoys.be
-- Un site de vente réservé uniquement de vendeur à vendeur : b2b.woodytoys.be
+- Un site présentant les produits de l'entreprise : [www.woodytoys.be](http://www.daxhelet.ovh/)
+- Un site de vente réservé uniquement de vendeur à vendeur : [b2b.woodytoys.be](http://b2b.daxhelet.ovh/)
 - Un outil ERP Web uniquement accessible sur le réseau interne pour la gestion des clients, commandes, stocks et l'organisation de la production
 
 Le code source de ces trois sites est préexistant, il s’agit d’un site statique en HTML/CSS
