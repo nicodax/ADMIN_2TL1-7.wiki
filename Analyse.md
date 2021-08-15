@@ -4,7 +4,7 @@ Explication de comment le réseau WoodyToys est mis en place sur le prototype : 
 
 # Schéma du prototype
 
-Affichage et explication du schéma du prototype et de son adressage. 
+[[Schéma Réseau]]
 
 
 
