@@ -1,3 +1,5 @@
+Responsable : [Nicolas Daxhelet](https://github.com/nicodax)
+
 # Etat de fonctionnement
 
 Toutes les fonctionnalités ont été configurées (cfr [[Analyse du service web]]), à l'exception des fonctionalités liées à la sécurité. Ces dernières seront configurées plus tard, lors de l'étape de sécurisation (cfr [[Sécurisation du service WEB]]) . 
