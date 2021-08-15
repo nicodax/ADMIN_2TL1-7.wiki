@@ -1,3 +1,5 @@
+Responsable : [Nicolas Daxhelet](https://github.com/nicodax)
+
 # Organisation des configurations 
 
 Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
