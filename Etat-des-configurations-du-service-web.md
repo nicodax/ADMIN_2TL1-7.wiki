@@ -50,13 +50,17 @@ La configuration du service nécessite différents containers docker :
 
 ## Serveur Web PHP Apache
 
-Le Serveur Web PHP Apache correspond à la majorité des configurations de notre service web. En effet, les autres éléments arrivent avec leur image docker préconfigurée et il ne reste plus qu'à les lier entre eux.
+Le Serveur Web PHP Apache correspond à la majorité des configurations de notre service web.
 
 Il a été nécessaire de modifier la préconfiguration du serveur afin de lui permettre d'héberger deux sites web différents ([www.daxhelet.ovh](http://www.daxhelet.ovh/) et [b2b.daxhelet.ovh](http://b2b.daxhelet.ovh/)).
 
-Se référer au [fichier de configuration d'apache](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB/config/vhost.conf) pour plus d'information
+Se référer au [fichier de configuration d'apache](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB/config/vhost.conf) pour plus d'informations sur la configuration des Virtual Hosts.
+
+L'image est créée à l'aide du fichier docker-compose.yml (voir ci-dessous).
 
 ## Serveur MySQL
+
+Très peu de
 
 ## phpMyAdmin
 
