@@ -56,14 +56,89 @@ Il a été nécessaire de modifier la préconfiguration du serveur afin de lui p
 
 Se référer au [fichier de configuration d'apache](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB/config/vhost.conf) pour plus d'informations sur la configuration des Virtual Hosts.
 
-L'image est créée à l'aide du fichier docker-compose.yml (voir ci-dessous).
+L'image est créée à l'aide du fichier docker-compose.yml :
+
+```yml
+# PHP Apache container
+php-apache-environment:
+    container_name: php-apache
+    # Build custom PHP Apache image and environment
+    build:
+        context: ./WEB
+        dockerfile: Dockerfile
+    depends_on:
+        - db
+    # Present Working Directory Setup :
+    #   copy all files from ./WEB/src/b2b to /var/www/html inside the container
+    volumes:
+        - ./WEB/src/b2b:/usr/local/apache2/htdocs/b2b/
+        - ./WEB/src/www:/usr/local/apache2/htdocs/www/
+    # Port mapping from Apache (80) to host (8000)
+    ports:
+        - 80:80
+    networks:
+        woodytoys:
+            ipv4_address: 172.16.20.1
+```
+
+docker-compose construit l'image docker définie dans le [Dockerfile](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB/Dockerfile).
+
+Ensuite, le container php-apache est lié à celui de la base de données.
+
+Enfin, les fichiers php et html sont copiés dans les répertoires internes du service afin de pouvoir être hébergés par celui-ci.
 
 ## Serveur MySQL
 
-Très peu de
+Très peu de configuration est nécessaire, hormis celle comprise dans le fichier docker-compose.yml :
+
+```yml
+# MySQL containerkey
+db:
+    container_name: db
+    image: mysql
+    # Restarts the service whenever any defined configuration changes
+    restart: always
+    # Environment Variables Setup
+    environment:
+        MYSQL_ROOT_PASSWORD: root
+        MYSQL_DATABASE: b2b
+        MYSQL_USER: admin
+        MYSQL_PASSWORD: admin
+    # Port mapping from MySQL (3306) to host (9906)
+    ports:
+        - 9906:3306
+    networks:
+        woodytoys:
+            ipv4_address: 172.16.10.4
+```
+
+Quatre variables d'environnement sont crées afin de permettre la création d'une base de donnée dans MySQL et de s"y connecter.
+
+Une adresse IPv4 lui est assignée selon le [[Schéma Réseau]] de l'entreprise.
 
 ## phpMyAdmin
 
+Très peu de configuration est nécessaire, hormis celle comprise dans le fichier docker-compose.yml :
+
+```yml
+# MySQL Handler
+phpmyadmin:
+    container_name: phpmyadmin 
+    image: phpmyadmin/phpmyadmin
+    ports:
+        - 8080:80
+    # Restarts the service whenever any defined configuration changes
+    restart: always
+    environment:
+        PMA_HOST: db
+    depends_on:
+        - db
+```
+
+Le container est lié à la base de données afin de pouvoir en modifier le contenu.
+
 ## docker-compose
+
+Se référer au fichier [docker-compose.yml](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/docker-compose.yml).
 
 # Sites internet publiques :
