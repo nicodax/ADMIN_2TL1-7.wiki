@@ -14,8 +14,8 @@ pour le site vitrine, et de sites dynamiques en PHP/MySQL pour l’ERP et le sit
 - Mettre en place une base de données MySQL
 - Mettre en place un serveur web
 - Mettre en place un outil générant les pages web PHP sur le serveur
-- Mettre en place le site www.woodytoys.be
-- Mettre en place le site b2b.woodytoys.be
+- Mettre en place le site [www.woodytoys.be](http://www.daxhelet.ovh/)
+- Mettre en place le site [b2b.woodytoys.be](http://b2b.daxhelet.ovh/)
 
 
 # Solutions possibles
