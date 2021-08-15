@@ -1,3 +1,5 @@
+Responsable : [Nicolas Daxhelet](https://github.com/nicodax)
+
 * Identification des risques
 
 * Contre-mesures contrant les risques identifiés
