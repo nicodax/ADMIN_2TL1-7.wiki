@@ -2,10 +2,6 @@
 
 # Plans de travail
 * [Organisation (Trello)](https://trello.com/b/QLA19ect/kanban-template)
-* [[Plan de travail commun]]
-* [[Plan de travail de Grégoire]]
-* [[Plan de travail de Liam]]
-* [[Plan de travail de Nicolas]]
 
 # Service Web
 * [[Analyse service web]]
