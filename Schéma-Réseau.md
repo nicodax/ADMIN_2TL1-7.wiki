@@ -1,3 +1,9 @@
-Cette section affiche le schéma WoodyToys global et présente les éléments globaux du schéma.  Les détails de chaque service seront repris dans les sections des services concernés (vous pouvez en indiquer les liens ici pour faciliter la navigation).  
-
 <img src="https://imgur.com/XaI0Zpa.png" alt="Schéma des réseaux" width="750"/>
+
+Analyse des services : 
+* [[Analyse du service DNS]]
+* [[Analyse du service mail]]
+* [[Analyse du service VoIP]]
+* [[Analyse du service web]]
+* [[Analyse des services internes]]
+* [[Analyse]] du prototype
