@@ -1,4 +1,4 @@
-<img src="https://imgur.com/XaI0Zpa.png" alt="Schéma des réseaux" width="750"/>
+<a href="https://imgur.com/s7iRvsk"><img src="https://i.imgur.com/s7iRvsk.png" title="source: imgur.com" /></a>
 
 Analyse des services : 
 * [[Analyse du service DNS]]
