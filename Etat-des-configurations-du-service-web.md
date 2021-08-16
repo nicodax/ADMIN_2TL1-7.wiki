@@ -14,12 +14,12 @@ Voici les fonctionnalités qui fonctionnent :
 - [x] Configurer le serveur MySQL
 - [x] Installer et configurer PhpMyAdmin 
 
-Voici les fonctionnalités qui ne fonctionnent pas (au moment d'écrire ces lignes, l'étape de sécurisation n'est pas encore réalisée sur le service web publique) : 
+Les fonctionalités associées à la sécurisation du serveur seront décrites dans la section [[Sécurisation du service web]] : 
 
-- [ ] Sécuriser le serveur 
-   - [ ] Changer le mot de passe
-   - [ ] Enlever l'accès anonyme
-   - [ ] Enlever l'accès root depuis d'autre utilisateur 
+- [x] Sécuriser le serveur 
+   - [x] Changer le mot de passe
+   - [x] Enlever l'accès anonyme
+   - [x] Enlever l'accès root depuis d'autre utilisateur 
 
 # Organisation des fichiers
 
