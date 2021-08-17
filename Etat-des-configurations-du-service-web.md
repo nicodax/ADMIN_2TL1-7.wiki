@@ -135,8 +135,6 @@ SSLUseStapling On
 SSLStaplingCache "shmcb:logs/ssl_stapling(32768)"
 ```
 
-Les deux premières lignes sont expliquées dans la section [[Sécurisation du service web]] de notre wiki
-
 Quatre balises \<VirtualHost> ont été créées afin de permettre la configuration de deux sites webs sur un unique serveur PHP Apache.
 
 Pour chaque site web :
