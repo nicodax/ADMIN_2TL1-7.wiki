@@ -151,11 +151,12 @@ Ce fichier contient les directives nécessaires à la configuration des options 
 2. La zone locale :
 
 ```conf
+### LOCAL ZONE
 # Internal zone
 zone "woodytoys.interne" {                                                                                                                                                              
     type forward;     
     # Forward to the internal DNS Server                                                                                                                                                      
-    forwarders { 172.16.10.1; };                                                                                                                                            
+    forwarders { 172.16.10.2; };                                                                                                                                            
     forward only;                                                                                                                                                           
 };                                                                                                                                                                          
 
@@ -163,7 +164,7 @@ zone "woodytoys.interne" {
 zone "10.16.172.in-addr.arpa" {                                                                                                                                                     
     type forward;     
     # Forward to the internal DNS Server                                                                                                                                                      
-    forwarders { 172.16.10.1; };                                                                                                                                            
+    forwarders { 172.16.10.2; };                                                                                                                                            
     forward only;                                                                                                                                                           
 };  
 
@@ -171,7 +172,7 @@ zone "10.16.172.in-addr.arpa" {
 zone "daxhelet.ovh" {                                                                                                                                                              
     type forward; 
     # Forward to the public DNS Server                                                                                                                                                          
-    forwarders { 172.16.20.3; };                                                                                                                                            
+    forwarders { 172.16.20.4; };                                                                                                                                            
     forward only;                                                                                                                                                           
 };
 ```
@@ -235,9 +236,9 @@ $TTL 604800
 
 woodytoys.interne.  IN      NS      ns.woodytoys.interne.
 
-ns                  IN      A       172.16.10.1  
-resolver            IN      A       172.16.10.2 
-erp                 IN      A       172.16.10.3 
+ns                  IN      A       172.16.10.2  
+resolver            IN      A       172.16.10.3 
+erp                 IN      A       172.16.10.4 
 ```
 
 Ce fichier définit les RR de la zone DNS interne de WoodyToys.

@@ -89,6 +89,7 @@ Il a été nécessaire de modifier la préconfiguration du serveur afin de lui p
     #RewriteEngine on
     #RewriteRule ^/(.*) https://yourserver.com/$1 [L,R=301]
 
+    Redirect permanent / https://www.daxhelet.ovh
 </VirtualHost>
 
 <VirtualHost *:443>
@@ -111,6 +112,7 @@ Il a été nécessaire de modifier la préconfiguration du serveur afin de lui p
     #RewriteEngine on
     #RewriteRule ^/(.*) https://yourserver.com/$1 [L,R=301]
 
+    Redirect permanent / https://b2b.daxhelet.ovh
 </VirtualHost>
 
 <VirtualHost *:443>
@@ -140,6 +142,8 @@ Quatre balises \<VirtualHost> ont été créées afin de permettre la configurat
 Pour chaque site web :
 * Un virtual host écoute sur le port 80 (HTTP) pour une requête de la page web spécifiée dans son Servername
 * Un virtual host écoute sur le port 443 (HTTPS) pour une requête de la page web spécifiée dans son Servername
+
+Toutes les requêtes sur le port 80 (HTTP) sont redirigées vers le port 443 (HTTPS).
 
 Après avoir reçu une requête, il renvoie le contenu du fichier HTML ou PHP situé dans son DocumentRoot.
 
