@@ -56,7 +56,7 @@ Se référer à l' [[Etat des configurations du service web]] pour plus d'inform
 
 2. Désactiver l'affichage de la version du serveur web Apache :
 
-Les lignes suivantes sont ajoutées au [fichier de configuration](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB-HTTPS/myvhost.conf) de Apache :
+Les lignes suivantes sont ajoutées au [fichier de configuration](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB-HTTPS/config/myvhost.conf) de Apache :
 
 ```
 # Disable server version display on the web page
@@ -70,7 +70,7 @@ Le serveur web PHP n'accède pas à la BDD par le biais de l'utilisateur root et
 
 4. Désactiver HTTP TRACE sur le serveur web :
 
-La ligne suivante est ajoutée au [fichier de configuration](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB-HTTPS/conf/myvhost.conf) de Apache :
+La ligne suivante est ajoutée au [fichier de configuration](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB-HTTPS/config/myvhost.conf) de Apache :
 
 ```
 # Deactivate HTTP TRACE
