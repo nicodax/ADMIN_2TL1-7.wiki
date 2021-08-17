@@ -179,7 +179,7 @@ On change le propriétaire de ces fichiers, ainsi que leurs permissions d'accès
 
 11. Limiter le nombre de connexions simultanées et persistantes :
 
-Les lignes suivantes sont ajoutées au [fichier de configuration](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB-HTTPS/myvhost.conf) de Apache :
+Les lignes suivantes sont ajoutées au [fichier de configuration](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/WEB-HTTPS/config/myvhost.conf) de Apache :
 
 ```
 # MaxClients and KeepAlive
