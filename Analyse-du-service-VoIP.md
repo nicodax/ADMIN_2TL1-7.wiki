@@ -132,7 +132,7 @@ La boîte vocale enregistre les messages vocaux destinés à un numéro SIP spé
 
 [[Schéma Réseau]]
 
-Le serveur VoIP est située dans le réseau DMZ (172.16.20.0/24) et identifiée par l'adresse IPv4 172.16.20.4.
+Le serveur VoIP est située dans le réseau DMZ (172.16.20.0/24) et identifiée par l'adresse IPv4 172.16.20.5.
 
 # Eléments de configuration
 
