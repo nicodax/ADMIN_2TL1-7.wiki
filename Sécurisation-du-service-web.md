@@ -52,7 +52,7 @@ Nous avons changé notre serveur web PHP Apache pour y parvenir. En effet, pour 
 >
 > In the case that certifacates do not exist, it will create it for the domains in the environment variable LETS_ENCRYPT_DOMAINS with the email in the LETS_ENCRYPT_EMAIL variable as the Let's Encrypt registration and recovery contact. The environment variable LETS_ENCRYPT_DOMAINS can be a comma separated list of domains that should be in the certificate.
 
-Se référer à l'[[Etat des configurations du service web]] pour plus d'informations sur la configuration du serveur web PHP Apache. (l'ancienne configuration n'y est plus expliquée. Toutefois les fichiers résident toujours dans le répertoire ./WEB de notre repository, avec leurs commentaires).
+Se référer à l' [[Etat des configurations du service web]] pour plus d'informations sur la configuration du serveur web PHP Apache. (l'ancienne configuration n'y est plus expliquée. Toutefois les fichiers résident toujours dans le répertoire ./WEB de notre repository, avec leurs commentaires).
 
 2. Désactiver l'affichage de la version du serveur web Apache :
 
