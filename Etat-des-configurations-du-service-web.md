@@ -16,8 +16,8 @@ Voici les fonctionnalités qui fonctionnent :
 
 # Sites internet publiques :
 
-* Le site vitrine de WoodyToys est accessibles à l'URL suivant : [http://www.daxhelet.ovh/](https://www.daxhelet.ovh/).
-* Le site b2b de WoodyToys est accessible à l'URL suivant : [http://b2b.daxhelet.ovh/](https://b2b.daxhelet.ovh/).
+* Le site vitrine de WoodyToys est accessibles à l'URL suivant : [https://www.daxhelet.ovh/](https://www.daxhelet.ovh/).
+* Le site b2b de WoodyToys est accessible à l'URL suivant : [https://b2b.daxhelet.ovh/](https://b2b.daxhelet.ovh/).
 
 # Organisation des fichiers
 
