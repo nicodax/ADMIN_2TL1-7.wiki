@@ -80,7 +80,7 @@ L'utilisation de Postfix implique l'utilisation d'un autre service pour le courr
 
 [[Schéma Réseau]]
 
-Le serveur MAIL est située dans le réseau DMZ (172.16.20.0/24) et identifiée par l'adresse IPv4 172.16.20.2.
+Le serveur MAIL est située dans le réseau DMZ (172.16.20.0/24) et identifiée par l'adresse IPv4 172.16.20.3.
 
 # Eléments de configuration
 
