@@ -145,26 +145,42 @@ Cette commande permet de renseigner le serveur autoritaire du domaine spécifié
 
 2. Depuis n'importe quelle machine :
 ```bash
-> dig soa b2b.daxhelet.ovh
+> dig soa daxhelet.ovh
 
-; <<>> DiG 9.16.1-Ubuntu <<>> soa b2b.daxhelet.ovh
+; <<>> DiG 9.11.3-1ubuntu1.15-Ubuntu <<>> soa daxhelet.ovh
 ;; global options: +cmd
 ;; Got answer:
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 24743
-;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 65116
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 13, ADDITIONAL: 1
 
 ;; OPT PSEUDOSECTION:
 ; EDNS: version: 0, flags:; udp: 4096
+; COOKIE: 0ff367c855b47632e3b74def611cdcee124459842c2d55a8 (good)
 ;; QUESTION SECTION:
-;b2b.daxhelet.ovh.              IN      SOA
+;daxhelet.ovh.                  IN      SOA
+
+;; ANSWER SECTION:
+daxhelet.ovh.           86400   IN      SOA     ns.daxhelet.ovh. admin.daxhelet.ovh. 2021032801 21600 3600 1209600 86400
 
 ;; AUTHORITY SECTION:
-daxhelet.ovh.           1134    IN      SOA     ns.daxhelet.ovh. admin.daxhelet.ovh. 2021032801 21600 3600 1209600 86400
+.                       466360  IN      NS      b.root-servers.net.
+.                       466360  IN      NS      j.root-servers.net.
+.                       466360  IN      NS      k.root-servers.net.
+.                       466360  IN      NS      f.root-servers.net.
+.                       466360  IN      NS      a.root-servers.net.
+.                       466360  IN      NS      m.root-servers.net.
+.                       466360  IN      NS      g.root-servers.net.
+.                       466360  IN      NS      e.root-servers.net.
+.                       466360  IN      NS      i.root-servers.net.
+.                       466360  IN      NS      l.root-servers.net.
+.                       466360  IN      NS      h.root-servers.net.
+.                       466360  IN      NS      d.root-servers.net.
+.                       466360  IN      NS      c.root-servers.net.
 
-;; Query time: 90 msec
-;; SERVER: 172.19.224.1#53(172.19.224.1)
-;; WHEN: Sun Aug 15 23:57:17 CEST 2021
-;; MSG SIZE  rcvd: 90
+;; Query time: 1 msec
+;; SERVER: 127.0.0.11#53(127.0.0.11)
+;; WHEN: Wed Aug 18 10:11:58 UTC 2021
+;; MSG SIZE  rcvd: 325
 ```
 
 Cette commande permet de renseigner le SOA du domaine spécifié.
@@ -215,7 +231,7 @@ b2b.daxhelet.ovh.       0       IN      A       37.187.225.10
 ;; MSG SIZE  rcvd: 66
 ```
 
-Cette commande permet de renseigner l'adresse IP de l'URL spécifié.
+Ces commandes permettent de renseigner l'adresse IP de l'URL spécifié.
 
 4. Depuis n'importe quelle machine :
 ```bash
@@ -269,7 +285,7 @@ Dans l'exemple ci-dessus, le fichier de zone ne comporte pas d'erreurs (aucun me
 
 # Maintenance
 
-## Procédure pour lancer l'exécution du serveur DNS (avec docker) :
+## Procédure pour lancer l'exécution du serveur DNS (avec docker)
 
 Attention, notre projet fonctionne à l'aide de docker-compose. Le fichier [docker-compose.yml](https://github.com/nicodax/ADMIN_2TL1-7/blob/main/docker-compose.yml), situé au niveau du root du projet, permet de lancer l'exécution de tous les containers en une fois à l'aide de la commande ```docker-compose up -d```. Les commandes suivantes permettent de lancer l'exécution du serveur DNS seul.
 
@@ -351,7 +367,7 @@ Il est nécessaire d'en modifier la ligne du A RECORD dans le fichier de zone.
 
 Il est nécessaire de supprimer la ligne du A RECORD dans le fichier de zone.
 
-## Procédure pour consulter les logs du container abritant le service DNS :
+## Procédure pour consulter les logs du container abritant le service DNS
 
 ```bash
 > docker logs ns
@@ -361,7 +377,7 @@ Il est nécessaire de supprimer la ligne du A RECORD dans le fichier de zone.
 
 ## Procédures et collecte d'information
 
-En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debuggage sur le serveur DNS : 
+En cas de disfonctionnement, voici les éléments à observer pour trouver des informations de debuggage sur le serveur DNS : 
 
 * Logs : ```docker logs ns```
 * Tester la connectivité IP : depuis un autre container, ```ping 172.16.20.3```
@@ -425,4 +441,4 @@ Un peu de contexte: nous n'avons pas été assez proactif en cours d'année pour
 
 Nous n'avions pas changé le serveur DNS du nom de domaine. Celui-ci était toujours pointée vers les serveurs DNS d'OVH.
 
-Après avoir changé cela (et attendu quelques heures que la modification s'effectue), tout fonctionnait comme attendu.
+Après avoir changé cela (et attendu quelques heures que la modification s'applique), tout fonctionnait comme attendu.
