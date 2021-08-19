@@ -81,7 +81,7 @@ Il définit ensuite les différent ns (Name Server), l'alias du serveur mail et 
 
 Pour finir, il définit les différents A RECORDS (liens entre un alias et une adresse IPv4).
 
-Dans l'exemple ci-dessus, on peut voir que l'adresse IPv4 du ns, du serveur mail et du serveur VoIP sont renseignées, au côté de celle des sites web publiques [www.daxhelet.ovh](http://www.daxhelet.ovh/) et [b2b.daxhelet.ovh](http://b2b.daxhelet.ovh/).
+Dans l'exemple ci-dessus, on peut voir que l'adresse IPv4 du ns, du serveur mail et du serveur VoIP sont renseignées au côté de celle des sites web publiques [www.daxhelet.ovh](http://www.daxhelet.ovh/) et [b2b.daxhelet.ovh](http://b2b.daxhelet.ovh/).
 
 3. Le fichier de configuration (named.conf) :
 
