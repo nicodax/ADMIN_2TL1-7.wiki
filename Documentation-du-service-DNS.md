@@ -97,8 +97,8 @@ options {
 	allow-query { any; };
 
 	# Authoritative DNS Server
-    recursion no;
-    allow-transfer { none; };
+        recursion no;
+        allow-transfer { none; };
 };
 
 ### LOCAL ZONE
