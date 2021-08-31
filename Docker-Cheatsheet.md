@@ -1,5 +1,3 @@
-# DOCKER CHEATSHEET
-
 Nettoyer docker :
 ```bash
 docker system prune -a --volumes -f
