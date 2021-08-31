@@ -41,7 +41,7 @@
 
 * [[Analyse]]
 * [[Schéma Réseau]]
-* [[Configuration]]
+* [[Docker Compose]]
 * [[Documentation]]
 * [[Sécurisation]]
 
