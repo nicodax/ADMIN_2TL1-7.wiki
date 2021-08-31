@@ -37,6 +37,8 @@ Il existe un poste utilisateur par département au sein de l'entreprise :
 * Le poste utilisateur des commerciaux, d'adresse IPv4 172.16.0.5.
 * Le poste utilisateur des ouvriers, d'adresse IPv4 172.16.0.6.
 
+Chaque requête de poste utilisateur est considéré comme du trafic interne, aussi ils ont accès à tous les services fournis par l'entreprise (ceux de la zone DMZ comme ceux de l'Intranet).
+
 ## Analyses des services
 
 Les détails de chaque services sont disponibles dans les sections suivantes : 
