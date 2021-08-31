@@ -1,8 +1,15 @@
 Voici le schéma du réseau WoodyToys. Il comprend les différents services à implémenter pour l'entreprise, ainsi que leurs ports et protocoles.
 
-<a href="https://imgur.com/cZCnsef"><img src="https://i.imgur.com/cZCnsef.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/I3leGGx"><img src="https://i.imgur.com/I3leGGx.png" title="source: imgur.com" /></a>
 
 ## DMZ
+
+La zone démilitarisée (DMZ) est la zone dans laquelle se trouvent les services publics, accessibles de l'extérieur comme de l'intérieur.
+
+Le sous réseau DMZ possède l'IPv4 suivant : 172.16.20.0/24.
+
+Plusieurs machines se trouvent dans ce sous-réseau : 
+* Le Serveur Web Publique, d'adresse IPv4 172.16.20.2 et ayant ses ports 
 
 ## Intranet
 
