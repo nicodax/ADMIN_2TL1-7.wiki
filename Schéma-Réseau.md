@@ -9,7 +9,10 @@ La zone démilitarisée (DMZ) est la zone dans laquelle se trouvent les services
 Le sous réseau DMZ possède l'IPv4 suivant : 172.16.20.0/24.
 
 Plusieurs machines se trouvent dans ce sous-réseau : 
-* Le Serveur Web Publique, d'adresse IPv4 172.16.20.2 et ayant ses ports 
+* Le Serveur Web Publique, d'adresse IPv4 172.16.20.2 et ayant ses ports 80 (http) et 443 (https) ouverts et expposés aux trafics interne et public (sinon, le Serveur Web ne serait pas "public").
+* Le Serveur Mail, d'adresse IPv4 172.16.20.3 et ayant ses ports 587 (SMTP), 993 (IMAP) et 110 (POP) ouverts et expposés aux trafics interne et public (possibilité de consulter ses mails professionnels en dehors de l'entreprise).
+* Le serveur DNS Public, d'adresse IPv4 172.16.20.4 et ayant son port 43 (TCP & UDP) ouvert et exposé aux trafics internes et public (possibilité de résoudre les noms de domaines du réseau DMZ depuis l'extérieur).
+* Le Serveur VoIP, d'adresse IPv4 172.16.20.5 et ayant son port 5060 (VoIP) ouvert et exposé aux trafics internes et publics (commerciaux en déplacement)
 
 ## Intranet
 
