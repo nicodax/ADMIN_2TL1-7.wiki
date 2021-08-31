@@ -1,6 +1,6 @@
 Voici le schéma du réseau WoodyToys. Il comprend les différents services à implémenter pour l'entreprise, ainsi que leurs ports et protocoles.
 
-<a href="https://imgur.com/j6SfbBn"><img src="https://i.imgur.com/j6SfbBn.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/1XT0gIz"><img src="https://i.imgur.com/1XT0gIz.png" title="source: imgur.com" /></a>
 
 ## DMZ
 
