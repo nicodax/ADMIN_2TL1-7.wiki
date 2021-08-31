@@ -19,7 +19,7 @@ docker images
 
 Exécuter une image : 
 ```bash
-docker run [-d] [-p CONTAINER_PORT:HOST_PORT] [--name CONTAINER_NAME] IMAGE_NAME
+docker run [-d] [-p HOST_PORT:CONTAINER_PORT] [--name CONTAINER_NAME] IMAGE_NAME
 ```
 
 > -d permet d'exécuter la commande en mode détaché (background)
