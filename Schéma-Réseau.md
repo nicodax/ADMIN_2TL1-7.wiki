@@ -1,4 +1,4 @@
-<a href="https://imgur.com/s7iRvsk"><img src="https://i.imgur.com/s7iRvsk.png" title="source: imgur.com" /></a>
+[Imgur](https://i.imgur.com/j6SfbBn.png)
 
 Analyse des services : 
 * [[Analyse du service DNS]]
